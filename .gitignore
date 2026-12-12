@@ -1,0 +1,12 @@
+# Secrets
+.env
+*.env
+!.env.example
+*.key
+*.pem
+
+# Données d'exécution des services
+**/data/
+**/config/
+**/conf/
+**/work/
