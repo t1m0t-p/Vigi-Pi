@@ -1,0 +1,9 @@
+[Unit]
+Description=Nightly check for AdGuard Home patch releases
+
+[Timer]
+OnCalendar=*-*-* 04:17
+RandomizedDelaySec=30min
+
+[Install]
+WantedBy=timers.target
