@@ -1,0 +1,4 @@
+#!/bin/sh
+result=$(curl -4 -fsS --max-time 20 -K /etc/duckdns.conf) || exit 1
+echo "DuckDNS: $result"
+[ "$result" = "OK" ]
